@@ -8,8 +8,8 @@
 * **Crear Usuario Administrador**: Permite crear el usuario que va a administrar el sitio, su creación y publicación.
 * **Crear Post**: Abre un editor donde pueden ser creados posts destinados a ser parte de una publicación.
 * **Crear Pagina**: Crea paginas estaticas en las que puede ser mostrado contenido seleccionado por el administrador.
-* **Insertar video en Pagina**: Permite insertar un video en la pagina que se crea con el editor de pagina.
-* **Insertar boton en Pagina**: Permite insertar un boton en la pagina que se creal con el editor de pagina.
-* **Insertar imagen en Pagina**: Permite insertar una imagen en la pagina que se crea en el edidior de pagina.
-* **Salir del editor de Pagina**: Permite abandonar el editor de pagina sin guardar los cambios.
-* **Salir del editor de Post**: Permite abandonar el edidor de post sin guardar los cambios.
+* **Insertar video en Pagina**: Permite insertar un video en la pagina que se crea con el editor de paginas.
+* **Insertar boton en Pagina**: Permite insertar un boton en la pagina que se creal con el editor de paginas.
+* **Insertar imagen en Pagina**: Permite insertar una imagen en la pagina que se crea en el edidior de paginas.
+* **Salir del editor de Paginas**: Permite abandonar el editor de pagina sin guardar los cambios.
+* **Salir del editor de Posts**: Permite abandonar el edidor de post sin guardar los cambios.
