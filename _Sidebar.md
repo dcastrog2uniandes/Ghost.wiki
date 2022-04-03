@@ -1,6 +1,6 @@
 #### Ghost App
-* [Listado de funcionalidades](Modelo-conceptual-David)
-* [Modelo de dominio](Modelo-conceptual-Nelson)
+* [Listado de funcionalidades]()
+* [Modelo de dominio](Modelo-de-dominio)
 * [Modelo GUI](Modelo-GUI)
-* [Reporte](Modelo-conceptual-unificado)
+* [Reporte]()
 ------------
