@@ -1,4 +1,4 @@
-Welcome to the Ghost wiki!
+# Welcome to the Ghost wiki!
 
 ### Integrantes
 
