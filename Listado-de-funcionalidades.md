@@ -8,5 +8,5 @@
 * **Insertar video con el editor de Paginas**: Permite insertar un video en la pagina que se crea con el editor de paginas.
 * **Insertar boton con el editor de  Paginas**: Permite insertar un boton en la pagina que se creal con el editor de paginas.
 * **Insertar imagen con el editor de Paginas**: Permite insertar una imagen en la pagina que se crea en el edidior de paginas.
-* **Salir del editor de Paginas**: Permite abandonar el editor de pagina sin guardar los cambios.
-* **Salir del editor de Posts**: Permite abandonar el edidor de post sin guardar los cambios.
+* **Salir del editor de Paginas**: Permite abandonar el editor de paginas guardardando los cambios.
+* **Salir del editor de Posts**: Permite abandonar el edidor de posts guardando los cambios.
