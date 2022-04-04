@@ -1,5 +1,8 @@
 ## Escenarios de pruebas ejecutados
 
+Formato en excel: [inventario-pruebas-exploratorias.xlsx](https://github.com/dcastrog2uniandes/Ghost/files/8405922/inventario-pruebas-exploratorias.xlsx)
+
+
 | Identificador de la prueba | Fecha<br>(dd/mm/aaaa) | Autor/Tester | Funcionalidad                    | Requerimiento<br>(Func., No func.) | Tipo de escenario<br>(Positivo, Negativo, Mix) | Nombre del escenario                                                     | Enlace a video de la prueba                                                                                                | Errores encontrados<br> (Id de las incidencias) |
 | -------------------------- | --------------------- | ------------ | -------------------------------- | ---------------------------------- | ---------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
 | 1                          | 2/04/2022             | David        | Invite people                    | Funcional                          | Negativo                                       | Invitar persona nueva desde el formulario                                | [Video](https://www.loom.com/share/95368592d196426e83356f70955d8602) | [#1](https://github.com/dcastrog2uniandes/Ghost/issues/1)                                        |
