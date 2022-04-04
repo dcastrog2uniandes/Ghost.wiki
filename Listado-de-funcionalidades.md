@@ -5,8 +5,8 @@
 * **Actualizar perfil**: permite editar la información del usuario como el nombre, correo, biografía, perfiles de redes sociales, foto, sitio web, ciudad y cambio de contraseña. 
 * **Filtrar posts**: permite filtrar u organizar los posts por usuario, estado, acceso o etiquetas. Es posible concatenar o unir filtros.
 * **Agregar miembros**: permite agregar miembros o usuarios quienes tendrán un perfil de consulta, así como la opción de recibir notificaciones por correo electrónico
-* **Insertar video con el editor de Paginas**: Permite insertar un video en la pagina que se crea con el editor de paginas.
-* **Insertar boton con el editor de  Paginas**: Permite insertar un boton en la pagina que se creal con el editor de paginas.
-* **Insertar imagen con el editor de Paginas**: Permite insertar una imagen en la pagina que se crea en el edidior de paginas.
-* **Salir del editor de Paginas**: Permite abandonar el editor de paginas guardardando los cambios.
-* **Salir del editor de Posts**: Permite abandonar el edidor de posts guardando los cambios.
+* **Insertar video con el editor de Páginas**: Permite insertar un video en la página que se crea con el editor de páginas.
+* **Insertar boton con el editor de  Páginas**: Permite insertar un botón en la página que se crea con el editor de páginas.
+* **Insertar imagen con el editor de Paginas**: Permite insertar una imagen en la pagina que se crea en el editor de páginas.
+* **Salir del editor de Paginas**: Permite abandonar el editor de paginas guardando los cambios.
+* **Salir del editor de Posts**: Permite abandonar el editor de posts guardando los cambios.
