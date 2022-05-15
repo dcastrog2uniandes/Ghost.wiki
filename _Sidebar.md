@@ -1,6 +1,6 @@
 #### Ghost App
 * [E2E Testing](E2E-Testing)
-* [VRT Testing]()
+* [VRT Testing](VRT)
 * [Listado de funcionalidades](Listado-de-funcionalidades)
 * [Modelo de dominio](Modelo-de-dominio)
 * [Modelo GUI](Modelo-GUI)
