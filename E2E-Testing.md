@@ -16,5 +16,13 @@
 ## Cypress
 
 ### Pros
+* Curva de aprendizaje baja
+* Soportado por la comunidad
+* Gran cantidad de métodos que facilitan la definición y escritura de las pruebas
+* Fácil instalación
+* Varios modos de ejecución de las pruebas (headles o usando el cliente) 
+* Generación de videos que permite visualizar posteriormente la prueba 
+* Facilidad para hacer debuggin directamente en el navegador 
 
 ### Contras
+* Dificultad para acceder a los diferentes elementos html mediante algunos los selectores
