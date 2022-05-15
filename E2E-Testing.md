@@ -26,3 +26,4 @@
 
 ### Contras
 * Dificultad para acceder a los diferentes elementos html mediante algunos los selectores
+* Dificultad para integrar otros modulos
