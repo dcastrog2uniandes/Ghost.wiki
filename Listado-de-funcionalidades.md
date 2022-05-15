@@ -10,3 +10,8 @@
 * **Insertar imagen con el editor de Paginas**: Permite insertar una imagen en la pagina que se crea en el editor de páginas.
 * **Salir del editor de Paginas**: Permite abandonar el editor de paginas guardando los cambios.
 * **Salir del editor de Posts**: Permite abandonar el editor de posts guardando los cambios.
+* **Eliminar post en scheduled**: Permite eliminar el primer post que se encuantra en la lista de scheduled
+* **Editar tag**: Permite editar el primer tag que se encuetra en la lista de tags
+* **Cambiar contraseña**: Permite cambiar la contraseña del administrador
+* **Emininar post en draft**: Permite eliminar el primer post que se encuentra en la lista drafs
+* **Revocar miembro**: Permite eliminar el primer un miembro subscrito en la pagina
