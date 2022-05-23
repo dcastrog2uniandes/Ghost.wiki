@@ -4,6 +4,15 @@
 
 De acuerdo con los requerimientos para evaluar los mecanismos de validación de datos en los formularios y el manejo de entradas inválidas, se han modificado los escenarios iniciales para soportar la generación de datos de manera asistida usando la librería **faker.js**. También se ha definido una función propia que genera datos aleatorios la cual se denominó ```generateString(lenght)``` la cual recibie como parametro la longitud de la cadena resultante.
 
+### A-priori
+Se generaron diferentes archivos con datos aletorios usando la aplicacion [Mockaroo](https://www.mockaroo.com/) dependiendo de la estructura de la funcionalidad a probar. Estos archivos están previamente cargados y se leen al momento de ejecutar las pruebas.
+
+### Aletorio
+Se genera una sola tupla de datos aletorios dependiendo del tipo de datos requerido usando la libreria ```faker.js``` y se va haciendo uso de esta a medida que se ejecuta la prueba (online)
+
+### (pseudo) aleatorio dinámico
+Se define un objeto con todos los atributos necesarios dependiendo de la información del formulario. Estos atributos se les asignan datos aletorios usando la libreria ```faker.js``` y luego se hace un llamado a cada atributo cuando sea solicitado. 
+
 ## Ejecución de las pruebas
 
 Los scripts que contienen las 120 pruebas se encuentra en la ruta ```Ghost/Cypress/cypress/integration/semana_7 ```. Para ejecutar las pruebas tiene las siguientes dos opciones:
