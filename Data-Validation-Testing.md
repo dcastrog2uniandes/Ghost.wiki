@@ -14,8 +14,11 @@ Se genera una sola tupla de datos aletorios dependiendo del tipo de datos requer
 Se define un objeto con todos los atributos necesarios dependiendo de la información del formulario. Estos atributos se les asignan datos aletorios usando la libreria ```faker.js``` y luego se hace un llamado a cada atributo cuando sea solicitado. 
 
 ## Ejecución de las pruebas
+Los scripts que contienen las 120 pruebas se encuentra en la ruta ```Ghost/Cypress/cypress/integration/semana_7 ```. Antes de ejecutar las pruebas, al nivel del archivo ```package.json``` ejecute el siguiente comando para instalar la libreria **faker.js**
 
-Los scripts que contienen las 120 pruebas se encuentra en la ruta ```Ghost/Cypress/cypress/integration/semana_7 ```. Para ejecutar las pruebas tiene las siguientes dos opciones:
+```npm install```
+
+Para ejecutar las pruebas tiene las siguientes dos opciones:
 1. **Modo headless:** ingrese a la carpeta ```Ghost/Cypress/cypress/integration/semana_7 ``` y ejecute el siguiente comando: <br>
     ```
     cypress run --headless
