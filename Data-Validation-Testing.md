@@ -1,35 +1,85 @@
 # Data Validation
 
-## Estrategias de generación de datos
+# Estrategias de generación de datos
 
 De acuerdo con los requerimientos para evaluar los mecanismos de validación de datos en los formularios y el manejo de entradas inválidas, se han modificado los escenarios iniciales para soportar la generación de datos de manera asistida usando la librería **faker.js**. También se ha definido una función propia que genera datos aleatorios la cual se denominó ```generateString(lenght)``` la cual recibie como parametro la longitud de la cadena resultante.
 
-### A-priori
+## A-priori
 Se generaron diferentes archivos con datos aletorios usando la aplicacion [Mockaroo](https://www.mockaroo.com/) dependiendo de la estructura de la funcionalidad a probar. Estos archivos están previamente cargados y se leen al momento de ejecutar las pruebas.
 
-### Aletorio
+## Aletorio
 Se genera una sola tupla de datos aletorios dependiendo del tipo de datos requerido usando la libreria ```faker.js``` y se va haciendo uso de esta a medida que se ejecuta la prueba (online)
 
-### (pseudo) aleatorio dinámico
+## (pseudo) aleatorio dinámico
 Se define un objeto con todos los atributos necesarios dependiendo de la información del formulario. Estos atributos se les asignan datos aletorios usando la libreria ```faker.js``` y luego se hace un llamado a cada atributo cuando sea solicitado. 
 
-## Ejecución de las pruebas
-Los scripts que contienen las 120 pruebas se encuentra en la ruta ```Ghost/Cypress/cypress/integration/semana_7 ```. Antes de ejecutar las pruebas, al nivel del archivo ```package.json``` ejecute el siguiente comando para instalar la libreria **faker.js**
+# Ejecución de las pruebas
+Los scripts que contienen las 120 pruebas se encuentra en la ruta ```Ghost/Cypress/cypress/integration/semana_7 ```. 
+Para poder ejecutar las pruebas, recuerde que previamente debe haber instalado Ghost en su versión 4.44 y Cypress de manera global. 
+## 1. Instalar Ghost
+Para instalar Ghost puede seguir las instrucciones que se encuentran en el archivo [Readme.MD](https://github.com/dcastrog2uniandes/Ghost) de este repositorio. Sin embargo, a continuación se resumen dichos pasos:
+### 1.1.  Instalar Docker Desktop
+Descargue el ejecutable desde la [página oficial](https://www.docker.com/products/docker-desktop/) y siga las instrucciones de acuerdo a su sistema operativo.
+### 1.2. Configurar la instacia de Ghost en Docker
+Cree una carpeta en el lugar que desee en su espacio local e incluya un archivo llamado ```docker-compose.yaml``` con el siguiente código:
+```
+version: "3.9"
+services:     
+  ghostv44:
+    image: ghost:4.44.0
+    volumes:
+      - ./g4:/var/lib/ghost/content
+    restart: always  
+    ports:
+    - 3002:2368
+    expose:
+      - 3002
+```
+###  1.3. Desplegar el contenedor Docker
+Desde la carpeta donde creó el archivo del paso anterior, ejecute el siguiente comando para desplegar el contenedor con la instancia de Ghost v4.44: 
+```
+docker-compose up
+```
+Por favor, verifique que:
+* En Docker Desktop que se haya creado un contenedor con la instancia de Ghost corriendo en el puerto 3002
+* Compruebe en su navegador la correcta ejecución de Ghost: http://localhost:3002/ghost/
+### 1.4. Configuración inicial de Ghost
+* La primera vez que corre Ghost de manera loca, debe crear el usuario administrador. Siga las instrucciones y por favor registre los siguientes datos:<br>
+ **email:** d.castrog2@uniandes.edu.co <br>
+ **contraseña:** Mari123456
+* Inicie sesión y compruebe que puede acceder al dashboard de administración
+## 2. Instalar Cypress 
+Recuerde que debe tener instalada una versión reciente de [node](https://nodejs.org/en/). Ejecute desde la consola el siguiente comando:
+```
+npm install -g cypress
+```
+## 3. Instalar dependencias 
+Al nivel del archivo ```package.json```, es decir, ubiquese en la ruta ```Ghost/Cypress/ ``` y ejecute el siguiente comando:
 
-```npm install```
+```
+npm install
+```
+Esto instalará ```fakerJs``` 
 
+## 4. Ejecutar las pruebas
 Para ejecutar las pruebas tiene las siguientes dos opciones:
-1. **Modo headless:** ingrese a la carpeta ```Ghost/Cypress/cypress/integration/semana_7 ``` y ejecute el siguiente comando: <br>
-    ```
-    cypress run --headless
-    ```
+
+### 4.1. Modo headless
+
+Ubiquese en la carpeta raíz donde clonó este repositorio e ingrese a la carpeta ```Ghost/Cypress/``` y ejecute el siguiente comando:
+```
+cypress run --headless
+```
 Esto ejecutará todas las pruebas y al final arrojará el resultado en la consola donde ejecutó el comando
 
-2. **Modo aplicación:** ejecute el siguiente comando desde cualquier ubicación:
-    ```
-    cypress open
-    ```
-    Esto abrirá un cliente de Cypress en el que podrá seleccionar la carpeta que contiene los scripts con las pruebas, seleccione la carpeta ```Ghost/Cypress/cypress/integration/semana_7``` y verá que se listan todos los archivos que contienen los scripts con los escenarios, seleccione el que desea ejecutar.
+### 4.2. Modo aplicación
+
+ejecute el siguiente comando desde cualquier ubicación:
+
+```
+cypress open
+```
+Esto abrirá un cliente de Cypress en el que podrá seleccionar la carpeta que contiene los scripts con las pruebas, seleccione la carpeta ```Ghost/Cypress/cypress/integration/semana_7``` y verá que se listan todos los archivos que contienen los scripts con los escenarios, seleccione el que desea ejecutar.
 
 ## Escenarios
 A continuacion se relacionan y detallan los escenarios implementados en la herramienta **Cypress**. Todos los escenarios incluyen realizar login y navegar hacia la funcionalidad
