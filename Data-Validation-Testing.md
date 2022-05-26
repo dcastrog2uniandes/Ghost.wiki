@@ -62,11 +62,14 @@ npm install
 Esto instalará ```fakerJs``` 
 
 ## 4. Ejecutar las pruebas
-Para ejecutar las pruebas tiene las siguientes dos opciones:
+
+Ubiquese en la carpeta raíz donde clonó este repositorio y elimine la carpeta ```escenarios/``` que se encuentra en ```Ghost/Cypress/cypress/integration/```. Esta carpeta contiene los escenarios para las pruebas VRT que no son necesarios para este caso.  
+
+Finalmente, para ejecutar las pruebas tiene las siguientes dos opciones:
 
 ### 4.1. Modo headless
 
-Ubiquese en la carpeta raíz donde clonó este repositorio e ingrese a la carpeta ```Ghost/Cypress/``` y ejecute el siguiente comando:
+Ubiquese en la carpeta carpeta ```Ghost/Cypress/``` y ejecute el siguiente comando:
 ```
 cypress run --headless
 ```
@@ -81,7 +84,7 @@ cypress open
 ```
 Esto abrirá un cliente de Cypress en el que podrá seleccionar la carpeta que contiene los scripts con las pruebas, seleccione la carpeta ```Ghost/Cypress/cypress/integration/semana_7``` y verá que se listan todos los archivos que contienen los scripts con los escenarios, seleccione el que desea ejecutar.
 
-## Escenarios
+# Escenarios
 A continuacion se relacionan y detallan los escenarios implementados en la herramienta **Cypress**. Todos los escenarios incluyen realizar login y navegar hacia la funcionalidad
 
 | Escenario | pool de datos               | Enfoque  | Descripcion                                                                                                                                                                     | Nombre archivo                                                                           |
