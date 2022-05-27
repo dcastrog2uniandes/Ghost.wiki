@@ -1,10 +1,25 @@
 #### Ghost App
-* [E2E Testing](E2E-Testing)
-* [VRT Testing](VRT)
-* [Data Validation Testing](Data-Validation-Testing)
-* [Pruebas Exploratorias Manuales]()
+
+## Pruebas Exploratorias Manuales
 * [Listado de funcionalidades](Listado-de-funcionalidades)
 * [Modelo de dominio](Modelo-de-dominio)
 * [Modelo GUI](Modelo-GUI)
 * [Inventario de pruebas](Inventario-de-pruebas)
+------------
+## Pruebas de Reconocimiento 
+* Monkeys
+* Rippers
+
+## Pruebas E2E
+* Kraken
+* Cypress
+* [E2E Testing](E2E-Testing)
+
+## Pruebas de Regresión Visual (VRT) 
+
+* [VRT Testing](VRT)
+
+## Pruebas con Gneración de Datos
+* [Data Validation Testing](Data-Validation-Testing)
+
 ------------
