@@ -11,8 +11,8 @@
 * [Rippers](Rippers)
 
 ## Pruebas E2E
-* Kraken
-* Cypress
+* [Kraken](Kraken)
+* [Cypress](Cypress)
 * [E2E Testing](E2E-Testing)
 
 ## Pruebas de Regresión Visual (VRT) 
