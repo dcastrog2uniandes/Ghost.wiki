@@ -35,7 +35,30 @@ Available on:
 Hit CTRL-C to stop the server
 ```
 ## Artefactos
-Una vez finalice la prueba en la carpeta ```Rippers/RIPuppetCoursera/results```. Haga clic en el archivo ```report.html``` y podrá ver el reporte. Este contiene tres secciones: las páginas web visitadas, el detalle de un estado y los errores del estado seleccionado. El contenido de las últimas dos secciones cambia según el nodo al que se le ha hecho clic del grafo de la primera sección. A continuación se muestra una imágen de las generadas que representa el grafo con los nodos visitados en la prueba
+Una vez finalice la prueba en la carpeta ```Rippers/RIPuppetCoursera/results```. Haga clic en el archivo ```report.html``` y podrá ver el reporte. Este contiene tres secciones: las páginas web visitadas, el detalle de un estado y los errores del estado seleccionado. La carpeta reports tiene la siguientes estructura:
+
+```
+2022-05-27T01.37.03.223Z/
+   chromium/
+      screenshots/
+         0.png
+         1.png
+         n.png
+      tempcrhomium/
+      report.html
+      graph.json
+       
+   webkit/
+      screenshots/
+         0.png
+         1.png
+         n.png
+      report.html
+      graph.json
+```
+El nombre de la carpeta está dada por la fecha  y la hora de cuando se ejecuta la prueba.
+
+A continuación se muestra una imágen de las generadas que representa el grafo con los nodos visitados en la prueba
 
 
 ![image](https://user-images.githubusercontent.com/99267339/170614750-152e7cba-621e-4955-836e-64ce3b08993e.png)
