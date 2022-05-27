@@ -19,6 +19,6 @@
 
 * [VRT Testing](VRT)
 
-## Pruebas con Gneración de Datos
+## Pruebas con Generación de Datos
 * [Data Validation Testing](Data-Validation-Testing)
 
