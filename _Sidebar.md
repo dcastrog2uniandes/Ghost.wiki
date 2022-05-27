@@ -5,7 +5,7 @@
 * [Modelo de dominio](Modelo-de-dominio)
 * [Modelo GUI](Modelo-GUI)
 * [Inventario de pruebas](Inventario-de-pruebas)
-------------
+
 ## Pruebas de Reconocimiento 
 * Monkeys
 * Rippers
@@ -22,4 +22,3 @@
 ## Pruebas con Gneración de Datos
 * [Data Validation Testing](Data-Validation-Testing)
 
-------------
