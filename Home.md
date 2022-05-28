@@ -225,16 +225,9 @@ https://www.youtube.com/watch?v=tYY7FTV31vM
     ```
     Seleccione la carpeta ```Ghost/Cypress/cypress/integration/``` y vera que se listan todos los escenarios definidos para las pruebas, seleccione el que desea ejecutar
 
-## Análisis y comentarios de las herramientas
-Ver la wiki:<br>
-[E2E Testing](https://github.com/dcastrog2uniandes/Ghost/wiki/E2E-Testing)<br>
-[VRT Testing](https://github.com/dcastrog2uniandes/Ghost/wiki/VRT)
-
-
 ## Generar reportes VRT usando Resemble JS
 
 Resemble.js es una herramienta que permite realizar análisis visual sobre imágenes haciendo uso de JavaScript y HTML. Esta se distribuye como una librería de Node.js, permite extraer información sobre una imagen y también realizar comparaciones entre imágenes.
-
 
 
 Tenga en cuenta que antes de ejecutar estas pruebas, primero debe haber ejecutado las pruebas en Kraken y Cypress, debido a que allí se generar los respectivos screenshots que serán utilizados por Resemble para la regresión visual. Los screenshots se encuentran en la siguiente ruta y tienen la siguiente estructura:<br>
