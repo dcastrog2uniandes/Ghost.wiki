@@ -196,19 +196,21 @@ A continuación se muestra una imágen de las generadas que representa el grafo 
 ## Pruebas E2E
 
 ### Kraken
-1. Al ejecutar las pruebas tenga presente que solo puede haber un archivos ```step.js```, pero actualmente se encuentra 4 archivos de ```step.js``` porque cada ingeniero automatizador realizó un total de 5 escenarios de prueba. Por lo tanto, es necesario dejar un único archivo al ejecutar las pruebas. La siguiente es la asignación de los archivos a los escenarios:<br><br>
-```step_1_5.js``` corresponde a: los escenarios 1 al 5 (tenga en cuenta que para cada escenario hay dos archivos, uno por cada versión)<br>
-```step_6_10.js``` corresponde a: los escenarios 6 al 10 (tenga en cuenta que para cada escenario hay dos archivos, uno por cada versión)<br>
-```step_11_15.js``` corresponde a: los escenarios 11 al 15 (tenga en cuenta que para cada escenario hay dos archivos, uno por cada versión)<br>
-```step_16_20.js``` corresponde a: los escenarios 16 al 20 (tenga en cuenta que para cada escenario hay dos archivos, uno por cada versión)<br>
-
-2. Desde la raiz del proyecto, es decir, al nivel del archivo ```package.json``` ejecute el siguiente comando para correr las pruebas:
+1. En la raíz de la carpeta Kraken encontrará los directorios grupo_features_1, grupo_features_2, grupo_features_3 y grupo_features_4
+2. Tomar el directorio grupo_features_1 renombrarlo por features
+3. Ingrese al directorio features y dentro de el encontrará una carpeta llamada ejecutar, en esta están los features con los que se validara las funcionalidades más importantes de Ghost, tomar un archivo a la vez y dejarlo en la raíz del directorio features de Kraken
+4. ejecutar el siguiente comando
 ```
 ./node_modules/kraken-node/bin/kraken-node run
 ```
-3. En caso de presentar errores, puede consultar la guia de instalación oficial de Kraken en el siguiente enlace: <br>
+5. Al finalizar la prueba por favor borrar este feature para que no entre en conflicto con una nueva ejecución 
+6. Una vez se ha terminado de ejecutar las pruebas por favor repetir los paso 2 al 4 con los otros grupos de escenarios
+
+
+Nota: 
+1. En caso de presentar errores, puede consultar la guía de instalación oficial de Kraken en el siguiente enlace: <br>
 https://thesoftwaredesignlab.github.io/AutTesingCodelabs/w5/krakenWeb/index.html <br><br>
-3.1. Si llega a presentar un error relacionado con **adb**, por favor haga la instalación como se sugiere en el siguiente vídeo: <br>
+2. Si llega a presentar un error relacionado con **adb**, por favor haga la instalación como se sugiere en el siguiente vídeo: <br>
 https://www.youtube.com/watch?v=tYY7FTV31vM
 
 ### Cypress
