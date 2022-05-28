@@ -16,6 +16,11 @@
 
 # Prerrequisitos
 
+## Clonar este repositorio con el siguiente comando
+``` 
+git clone https://github.com/dcastrog2uniandes/Ghost.git 
+```
+
 ## Instalación de Docker
 En primer lugar se deben instalar las dos versiones de Ghost. Una opción es instalar en su equipo local las dos images Docker, una por cada versión.
 Para instalar Docker, descargue el ejecutable desde la página oficial y siga las instrucciones de acuerdo a su sistema operativo:
