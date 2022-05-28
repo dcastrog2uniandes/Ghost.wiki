@@ -264,7 +264,7 @@ Esto generará el reporte y la comparación de las respectivas imagenes para tod
 
 ```
 RTV_ResembleJS/
-  reports/
+  results/
     scenario{{numero_escenario}}/
       compare/
         -compare-1.png
