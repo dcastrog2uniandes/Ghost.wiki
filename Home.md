@@ -215,7 +215,7 @@ https://www.youtube.com/watch?v=tYY7FTV31vM
 
 ### Cypress
 2. Para ejecutar las pruebas tiene las siguientes dos opciones:<br>
-2.1. Modo headless: ingrese a la carpeta ```Ghost/Cypress/cypress/integration/``` y ejecute el siguiente comando: <br>
+2.1. Modo headless: ingrese a la carpeta ```Ghost/Cypress/``` y ejecute el siguiente comando: <br>
     ```
     cypress run --headless
     ```
