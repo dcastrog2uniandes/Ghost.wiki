@@ -133,7 +133,6 @@ Una vez finalice la prueba en la carpeta ```Monkeys/monkeys-cypress/results```  
 
 Para ejecutar las pruebas exploratorias utilizando RIPuppet siga los pasos:
 
-* Descargue el repositorio de esta pagina ( [https://github.com/dcastrog2uniandes/Ghost.git](https://github.com/dcastrog2uniandes/Ghost.git) )
 * Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta ```Rippers/RIPuppetCoursera/```
 * Ejecutar los siguientes comandos:
 
