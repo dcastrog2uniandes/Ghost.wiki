@@ -249,7 +249,12 @@ Kraken/
 Donde ```{{numero_escenario}}``` es el numero del escenario. Cada escenario contiene dos carpetas, una para cada versión y estas contienen los respectivos screenshots.
 
 ### Ejecución de las pruebas de Regresión Visual
-una vez haya clonado este repositorio en su maquina local, ubiquese en la carpeta **RTV_ResembleJS** y ejecute el siguiente comando:
+Ubiquese en la carpeta **RTV_ResembleJS** y ejecute el siguiente comando:
+
+```
+npm install
+```
+Finalizada la instalación de las dependencias necesarias para ejecutar ResembleJS, por favor ejecutar el siguiente comando
 
 ```
 node index.js
