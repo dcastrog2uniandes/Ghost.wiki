@@ -1,9 +1,9 @@
 ### Retrospectiva Final
 
-Nelson Barreto
-David Castro
-Daniel Huertas
-Oscar Tobar
+* Nelson Barreto
+* David Castro
+* Daniel Huertas
+* Oscar Tobar
 
 #### Dejar de hacer:
 
