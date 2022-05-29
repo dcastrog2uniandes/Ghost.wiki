@@ -7,30 +7,36 @@
 
 #### Dejar de hacer:
 
-- Tareas el fin de semana
-- Esperar que los turtores resuelvan las dudas
-- Confiar que queda tiempo fuera del planeado
+* Entregas el último día
+* No planear las actividades de la semana con antelación
+* Empezar a trabajar en el proyecto hasta después del miércoles
+* 
+
 
 #### Empezar a hacer:
 
-- Cuadrar la agenda para estudiar en la mañana y la noche
-- Establecer entregables y fechas claras
-- Llevar apuntes de todo lo visto en clase fuera del computador
+* Desarrollar todos los tutoriales de las herramientas antes de las reuniones
+* Organizar mejor las pruebas
+* Documentar claramente el trabajo que se realiza, para poder ser reusarlo mas adelante
+* Crear un repositorio centralizado para el grupo de trabajo
 
 #### Hacer más de:
 
-- Cacharreo y la investigación propia
-- Ejercicios de los temas vistos en clase
-- Creacion de plantillas y notas de lo visto
+* Apoyarse mas en los tutores
+* Leer documentación extra de las herramientas de pruebas
+* Planeación de la semana de trabajo
+* Reuniones por microsoft teams periódicas
 
 #### Hacer menos de:
 
-- Estudio hasta altas horas de la madrugada
-- Estudio los fines de semana
-- Backups innecesarios
+* Reuniones innecesarias
+* Asistir a las reuniones sin haber leído el el trabajo a realizar primero
+* Entregas con Trabajo individual a ultima hora 
+* No informar el avance del trabajo individual al grupo
 
 #### Seguir haciendo:
 
-- Backups y repositorios
-- Repaso de lo visto en clase
-- Comunicación efectiva con los compañeros
+* Repaso de lo visto en clase
+* Apoyarse del grupo de whatsApp para comunicarse con el grupo
+* Mantener la motivación por la materia
+
