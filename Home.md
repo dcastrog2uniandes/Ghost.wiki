@@ -9,7 +9,8 @@
 | Oscar U. Tobar Rios| o.tobar@uniandes.edu.co |
 | Daniel Andres Huertas Mercado | d.huertasm@uniandes.edu.co |
 
-
+# Video entrega final
+[Grupo 4](https://uniandes-my.sharepoint.com/:v:/g/personal/nbarreto_uniandes_edu_co/EQvCrodtFFNNnF1pc6TkR1wBux2aFbZ1RW6rL9jANAuG_A?e=jdyMyz)
 # Estrategia de pruebas
 - Aplicación bajo pruebas: Ghost
 - Versiones: 4.35 y 4.44
