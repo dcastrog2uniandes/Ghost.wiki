@@ -11,6 +11,16 @@
 
 # Video entrega final
 [Grupo 4](https://uniandes-my.sharepoint.com/:v:/g/personal/nbarreto_uniandes_edu_co/EQvCrodtFFNNnF1pc6TkR1wBux2aFbZ1RW6rL9jANAuG_A?e=jdyMyz)
+
+# Documento
+Ver documento 
+[Estrategia de pruebas.pdf](https://github.com/dcastrog2uniandes/Ghost/files/8792689/Estrategia.de.pruebas.pdf)
+
+# Presentación
+ver PowerPoint 
+[EstrategiaPruebas.pptx](https://github.com/dcastrog2uniandes/Ghost/files/8792690/EstrategiaPruebas.pptx)
+
+
 # Estrategia de pruebas
 - Aplicación bajo pruebas: Ghost
 - Versiones: 4.35 y 4.44
