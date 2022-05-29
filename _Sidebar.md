@@ -22,3 +22,6 @@
 ## Pruebas con Generación de Datos
 * [Data Validation Testing](Data-Validation-Testing)
 
+
+## Retrospectiva 
+* [Retrospectiva Final](retrospectiva)
