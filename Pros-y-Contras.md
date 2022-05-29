@@ -57,6 +57,8 @@
 *	Deben ser ejecutados con más tiempo de máquina pues su ejecución es más lenta
 *	Se requiere una maquina dedicada a la labor por su alto consumo de memoria
 
+
+## VRT
 ### Pros
 * Fácil instalación.
 * Se requiere únicamente de un archivo para definir y ejecutar las pruebas.
@@ -66,4 +68,7 @@
 * Soportada por la comunidad
 
 ### Contras
-* Puede que en casos donde la cantidad de imágenes a comprar sea significativa, puede ser lenta, sin embargo, para nuestro caso de uso no se evidencio mayor lentitud. 
+* Puede que en casos donde la cantidad de imágenes a comprar sea significativa, puede ser lenta, sin embargo, para nuestro caso de uso no se evidencio mayor lentitud.
+
+
+ 
