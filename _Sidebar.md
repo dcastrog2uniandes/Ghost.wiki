@@ -22,6 +22,9 @@
 ## Pruebas con Generación de Datos
 * [Data Validation Testing](Data-Validation-Testing)
 
+## Análisis de Herramientas
+* [Pros y Contras](Pros y Contras)
+
 
 ## Retrospectiva 
 * [Retrospectiva Final](retrospectiva)
