@@ -29,16 +29,16 @@
 * Dificultad para integrar otros modulos
 
 
-##Monkeys
+## Monkeys
 
-###Pros
+### Pros
 *	Bajos costos de implementación
 *	Facilidad para generar altos volúmenes de eventos en las pruebas
 *	No se requiere tener conocimiento previo del software
 *	Rapidez para encontrar errores o fallas
 *	Cuando se utiliza el monkey test es posible identificar casos de prueba que no se le hubieran ocurrido a una persona
 
-###Contras
+### Contras
 *	No son útiles para diferentes tamaños de pantalla pues se pueden quedar atascados al no saber cómo continuar
 *	Alto tasa de eventos fallidos (Flaky)
 *	En muchos casos las pruebas se quedan estancadas porque no puede identificar el flujo correcto para una pantalla
@@ -47,15 +47,13 @@
 *	Pueden durar mucho tiempo en encontrar un error
 
 ## Rippers
-###Pros
+### Pros
 *	Ayudan a generar el mapa de navegación de la aplicación rápidamente
 *	Ayudan a explorar según los niveles de profundidad deseado
 *	No se requiere tener conocimiento previo del software
 *	Mayor cobertura del código
 
-###Contras
+### Contras
 *	Deben ser ejecutados con más tiempo de máquina pues su ejecución es más lenta
 *	Se requiere una maquina dedicada a la labor por su alto consumo de memoria
 
-###
-* 
