@@ -57,3 +57,13 @@
 *	Deben ser ejecutados con más tiempo de máquina pues su ejecución es más lenta
 *	Se requiere una maquina dedicada a la labor por su alto consumo de memoria
 
+### Pros
+* Fácil instalación.
+* Se requiere únicamente de un archivo para definir y ejecutar las pruebas.
+* No es necesario definir las pruebas E2E en el código, únicamente con las imágenes que se quieren comparar es suficiente. 
+* Fácil generación de reportes en formato HTML
+* Bastante documentación y ejemplos
+* Soportada por la comunidad
+
+### Contras
+* Puede que en casos donde la cantidad de imágenes a comprar sea significativa, puede ser lenta, sin embargo, para nuestro caso de uso no se evidencio mayor lentitud. 
