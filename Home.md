@@ -31,6 +31,7 @@ ver PowerPoint
 ``` 
 git clone https://github.com/dcastrog2uniandes/Ghost.git 
 ```
+Los comandos que se deben ingresar en los pasos posteriores (desde la consola de comandos) se deben ejecutar en la carpeta donde clonó su repositorio dentro de la subcarpeta Ghost
 
 ## Instalación de Docker
 En primer lugar se deben instalar las dos versiones de Ghost. Una opción es instalar en su equipo local las dos images Docker, una por cada versión.
@@ -80,7 +81,7 @@ docker-compose up
     Versión 4.35 = http://localhost:3001/ghost/
     
  ### Configuración inicial de Ghost
- 1. La primera vez que corre Ghost de manera loca, debe crear el usuario administrador. Siga las instrucciones y por favor registre los siguientes datos:<br>
+ 1. La primera vez que corre Ghost de manera local, debe crear el usuario administrador. Siga las instrucciones y por favor registre los siguientes datos:<br>
  **email:** d.castrog2@uniandes.edu.co <br>
  **contraseña:** Mari123456
  2. Inicie sesión y compruebe que puede acceder al dashboard de administración, en ambas instancias de Ghost.
@@ -91,10 +92,11 @@ Para poder instalar las dos API's de automatización que se serán empleadas par
 
 ### Instalar Kraken
 Kraken es una herramienta de código abierto para realizar pruebas automáticas del tipo E2E con aplicaciones móviles para Android y aplicaciones WEB
-1. Para instalar la herramienta, abra una terminal e ingrese el siguiente comando:
+1. Para instalar la herramienta, abra una terminal, ubíquese en la carpeta Kraken e ingrese el siguiente comando:
 
 ```
-npm install kraken-node -g
+npm install kraken-node
+
 ```
 2. Una vez tenga en su espacio local el código de este repositorio, desde la carpeta __kraken__ ejecute el siguiente comando para instalar las dependencias necesarias:
 ```
