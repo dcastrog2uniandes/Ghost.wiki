@@ -92,7 +92,7 @@ Para poder instalar las dos API's de automatización que se serán empleadas par
 
 ### Instalar Kraken
 Kraken es una herramienta de código abierto para realizar pruebas automáticas del tipo E2E con aplicaciones móviles para Android y aplicaciones WEB
-1. Para instalar la herramienta, abra una terminal, ubíquese en la carpeta Kraken e ingrese el siguiente comando:
+1. Para instalar la herramienta, abra una terminal, ubíquese en la carpeta **Kraken **e ingrese el siguiente comando:
 
 ```
 npm install kraken-node
@@ -124,7 +124,7 @@ Para estas pruebas no se requiere la ejecución de algún software, de acuerdo a
 Para ejecutar las pruebas exploratorias utilizando pruebas aleatorias automatizadas con Monkeys-Cypress ejecute los siguientes pasos:
 
 * Descargue el repositorio de esta pagina ( [https://github.com/dcastrog2uniandes/Ghost.git](https://github.com/dcastrog2uniandes/Ghost.git) )
-* Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta ```Monkeys/monkey-cypress```
+* Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta ```**Monkeys/monkey-cypress**```
 * Ejecutar los siguientes comandos:
 
 ### Instalar dependecias:
@@ -139,14 +139,14 @@ Para ejecutar las pruebas exploratorias utilizando pruebas aleatorias automatiza
 ```
  cypress run -C smart-monkey-config.json
 ```
-Una vez finalice la prueba en la carpeta ```Monkeys/monkey-cypress/results```  quedará el reporte y el video del Monkey
+Una vez finalice la prueba en la carpeta ```**Monkeys/monkey-cypress/results**```  quedará el reporte y el video del Monkey
 
 
 ## Pruebas de reconocimiento RiPuppet
 
 Para ejecutar las pruebas exploratorias utilizando RIPuppet siga los pasos:
 
-* Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta ```Rippers/RIPuppetCoursera/```
+* Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta ```**Rippers/RIPuppetCoursera/**```
 * Ejecutar los siguientes comandos:
 
 ### Instalar dependecias:
@@ -159,7 +159,7 @@ Para ejecutar las pruebas exploratorias utilizando RIPuppet siga los pasos:
 
 ```
 ### Ver reporte
-Para poder ver el contenido del reporte en su navegador web, debe servir los archivos en un puerto. Esto quiere decir, crear un servidor sencillo que aloje los archivos en su máquina local. Este proceso es bastante sencillo y para lograrlo. En una terminal, ubíquese en el directorio ```Rippers/RIPuppetCoursera/results```. Desde allí, ejecute el siguiente comando para instalar la librería http-server de Node.js:
+Para poder ver el contenido del reporte en su navegador web, debe servir los archivos en un puerto. Esto quiere decir, crear un servidor sencillo que aloje los archivos en su máquina local. Este proceso es bastante sencillo y para lograrlo. En una terminal, ubíquese en el directorio ```**Rippers/RIPuppetCoursera/results**```. Desde allí, ejecute el siguiente comando para instalar la librería http-server de Node.js:
 ```
 npm install -g http-server
 ```
@@ -177,7 +177,7 @@ Available on:
 Hit CTRL-C to stop the server
 ```
 ## Artefactos
-Una vez finalice la prueba en la carpeta ```Rippers/RIPuppetCoursera/results```. Haga clic en el archivo ```report.html``` y podrá ver el reporte. Este contiene tres secciones: las páginas web visitadas, el detalle de un estado y los errores del estado seleccionado. La carpeta reports tiene la siguientes estructura:
+Una vez finalice la prueba en la carpeta ```**Rippers/RIPuppetCoursera/results**```. Haga clic en el archivo ```report.html``` y podrá ver el reporte. Este contiene tres secciones: las páginas web visitadas, el detalle de un estado y los errores del estado seleccionado. La carpeta **Rippers/RIPuppetCoursera/reports **tiene la siguientes estructura:
 
 ```
 2022-05-27T01.37.03.223Z/
@@ -200,7 +200,7 @@ Una vez finalice la prueba en la carpeta ```Rippers/RIPuppetCoursera/results```.
 ```
 El nombre de la carpeta está dada por la fecha  y la hora de cuando se ejecuta la prueba.
 
-A continuación se muestra una imágen de las generadas que representa el grafo con los nodos visitados en la prueba
+A continuación se muestra una imagen de las generadas que representa el grafo con los nodos visitados en la prueba
 
 
 ![image](https://user-images.githubusercontent.com/99267339/170614750-152e7cba-621e-4955-836e-64ce3b08993e.png)
@@ -209,15 +209,16 @@ A continuación se muestra una imágen de las generadas que representa el grafo 
 ## Pruebas E2E
 
 ### Kraken
-1. En la carpeta _**Kraken **_encontrará los directorios grupo_features_1, grupo_features_2, grupo_features_3 y grupo_features_4
-2. Tomar el directorio grupo_features_1 renombrarlo por features
-3. Ingrese al directorio Kraken/features y dentro de el encontrará una carpeta llamada ejecutar, (en esta están los features con los que se validara las funcionalidades más importantes de Ghost), tomar un archivo a la vez y dejarlo en el directorio Kraken/features
-4. ejecutar el siguiente comando
+1. En la carpeta _**Kraken **_encontrará los directorios grupo_features_1, grupo_features_2, grupo_features_3 y grupo_features_4 para los cuales debe hacer lo siguiente.
+2. **Tomar el primer directorio** que aparezca (EJ: Kraken/grupo_features_1 ) **renombrarlo **por **Kraken/features**
+3. Ingrese al directorio **Kraken/features/ejecutar**  (están los features con los que se validara las funcionalidades más importantes de Ghost), mover el primer archivo al directorio **Kraken/features**
+4. Ingrese al shell bash y en la carpeta **Kraken** ejecutar el siguiente comando
 ```
 ./node_modules/kraken-node/bin/kraken-node run
 ```
-5. Al finalizar la prueba por favor borrar este feature para que no entre en conflicto con una nueva ejecución 
-6. Una vez se ha terminado de ejecutar las pruebas por favor repetir los paso 2 al 4 con los otros grupos de escenarios
+5. Al finalizar la prueba borre el archivo que esta en **Kraken/features**
+6. Ejecute la siguiente prueba como se describe en los pasos 3 y 4. Hasta que no tenga mas archivos. Cuando la carpeta del grupo de features este vacía Bórrela.  
+6. Una vez se ha terminado de ejecutar todas las pruebas de este grupo, borre la carpeta **Kraken/features** y repetir los pasos 2 al 5 con los otros 3 grupos de features. 
 
 
 Nota: 
