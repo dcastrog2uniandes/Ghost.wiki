@@ -209,7 +209,7 @@ A continuación se muestra una imagen de las generadas que representa el grafo c
 ## Pruebas E2E
 
 ### Kraken
-1. En la carpeta _**Kraken **_encontrará los directorios grupo_features_1, grupo_features_2, grupo_features_3 y grupo_features_4 para los cuales debe hacer lo siguiente.
+1. En la carpeta **Kraken ** encontrará los directorios grupo_features_1, grupo_features_2, grupo_features_3 y grupo_features_4 para los cuales debe hacer lo siguiente.
 2. **Tomar el primer directorio** que aparezca (EJ: Kraken/grupo_features_1 ) **renombrarlo **por **Kraken/features**
 3. Ingrese al directorio **Kraken/features/ejecutar**  (están los features con los que se validara las funcionalidades más importantes de Ghost), mover el primer archivo al directorio **Kraken/features**
 4. Ingrese al shell bash y en la carpeta **Kraken** ejecutar el siguiente comando
@@ -229,7 +229,7 @@ https://www.youtube.com/watch?v=tYY7FTV31vM
 
 ### Cypress
 2. Para ejecutar las pruebas tiene las siguientes dos opciones:<br>
-2.1. Modo headless: ingrese a la carpeta ```Ghost/Cypress/``` y ejecute el siguiente comando: <br>
+2.1. Modo headless: ingrese a la carpeta ```**Ghost/Cypress/**``` y ejecute el siguiente comando: <br>
     ```
     cypress run --headless
     ```
@@ -237,7 +237,7 @@ https://www.youtube.com/watch?v=tYY7FTV31vM
     ```
     cypress open
     ```
-    Seleccione la carpeta ```Ghost/Cypress/cypress/integration/``` y vera que se listan todos los escenarios definidos para las pruebas, seleccione el que desea ejecutar
+    Seleccione la carpeta ```**Ghost/Cypress/cypress/integration/**``` y vera que se listan todos los escenarios definidos para las pruebas, seleccione el que desea ejecutar
 
 ## Generar reportes VRT usando Resemble JS
 
