@@ -268,13 +268,13 @@ Ubiquese en la carpeta **RTV_ResembleJS** y ejecute el siguiente comando:
 ```
 npm install
 ```
-Finalizada la instalación de las dependencias necesarias para ejecutar ResembleJS, por favor ejecutar el siguiente comando
+Finalizada la instalación de las dependencias necesarias para ejecutar ResembleJS, ejecutar en la carpeta **RTV_ResembleJS** el siguiente comando
 
 ```
 node index.js
 ```
 
-Esto generará el reporte y la comparación de las respectivas imagenes para todos los escenarios definidos. Note que en la carpeta ```RTV_ResembleJS/results``` se encuentran las imagenes resultantes de la comparación y el reporte generado por cada escenario, el cual tiene la siguiente estructura:
+Esto generará el reporte y la comparación de las respectivas imágenes para todos los escenarios definidos. Note que en la carpeta ```**RTV_ResembleJS/results**``` se encuentran las imágenes resultantes de la comparación y el reporte generado por cada escenario, el cual tiene la siguiente estructura:
 
 ```
 RTV_ResembleJS/
