@@ -124,7 +124,7 @@ Para estas pruebas no se requiere la ejecución de algún software, de acuerdo a
 Para ejecutar las pruebas exploratorias utilizando pruebas aleatorias automatizadas con Monkeys-Cypress ejecute los siguientes pasos:
 
 * Descargue el repositorio de esta pagina ( [https://github.com/dcastrog2uniandes/Ghost.git](https://github.com/dcastrog2uniandes/Ghost.git) )
-* Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta ```**Monkeys/monkey-cypress**```
+* Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta **```Monkeys/monkey-cypress```**
 * Ejecutar los siguientes comandos:
 
 ### Instalar dependecias:
@@ -139,14 +139,14 @@ Para ejecutar las pruebas exploratorias utilizando pruebas aleatorias automatiza
 ```
  cypress run -C smart-monkey-config.json
 ```
-Una vez finalice la prueba en la carpeta ```**Monkeys/monkey-cypress/results**```  quedará el reporte y el video del Monkey
+Una vez finalice la prueba en la carpeta **```Monkeys/monkey-cypress/results```**  quedará el reporte y el video del Monkey
 
 
 ## Pruebas de reconocimiento RiPuppet
 
 Para ejecutar las pruebas exploratorias utilizando RIPuppet siga los pasos:
 
-* Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta ```**Rippers/RIPuppetCoursera/**```
+* Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta **```Rippers/RIPuppetCoursera/```**
 * Ejecutar los siguientes comandos:
 
 ### Instalar dependecias:
@@ -159,7 +159,7 @@ Para ejecutar las pruebas exploratorias utilizando RIPuppet siga los pasos:
 
 ```
 ### Ver reporte
-Para poder ver el contenido del reporte en su navegador web, debe servir los archivos en un puerto. Esto quiere decir, crear un servidor sencillo que aloje los archivos en su máquina local. Este proceso es bastante sencillo y para lograrlo. En una terminal, ubíquese en el directorio ```**Rippers/RIPuppetCoursera/results**```. Desde allí, ejecute el siguiente comando para instalar la librería http-server de Node.js:
+Para poder ver el contenido del reporte en su navegador web, debe servir los archivos en un puerto. Esto quiere decir, crear un servidor sencillo que aloje los archivos en su máquina local. Este proceso es bastante sencillo y para lograrlo. En una terminal, ubíquese en el directorio **```Rippers/RIPuppetCoursera/results```**. Desde allí, ejecute el siguiente comando para instalar la librería http-server de Node.js:
 ```
 npm install -g http-server
 ```
@@ -177,7 +177,7 @@ Available on:
 Hit CTRL-C to stop the server
 ```
 ## Artefactos
-Una vez finalice la prueba en la carpeta ```**Rippers/RIPuppetCoursera/results**```. Haga clic en el archivo ```report.html``` y podrá ver el reporte. Este contiene tres secciones: las páginas web visitadas, el detalle de un estado y los errores del estado seleccionado. La carpeta **Rippers/RIPuppetCoursera/reports **tiene la siguientes estructura:
+Una vez finalice la prueba en la carpeta **```Rippers/RIPuppetCoursera/results```**. Haga clic en el archivo ```report.html``` y podrá ver el reporte. Este contiene tres secciones: las páginas web visitadas, el detalle de un estado y los errores del estado seleccionado. La carpeta **Rippers/RIPuppetCoursera/reports **tiene la siguientes estructura:
 
 ```
 2022-05-27T01.37.03.223Z/
@@ -229,7 +229,7 @@ https://www.youtube.com/watch?v=tYY7FTV31vM
 
 ### Cypress
 2. Para ejecutar las pruebas tiene las siguientes dos opciones:<br>
-2.1. Modo headless: ingrese a la carpeta ```**Ghost/Cypress/**``` y ejecute el siguiente comando: <br>
+2.1. Modo headless: ingrese a la carpeta **```Ghost/Cypress/```** y ejecute el siguiente comando: <br>
     ```
     cypress run --headless
     ```
@@ -237,7 +237,7 @@ https://www.youtube.com/watch?v=tYY7FTV31vM
     ```
     cypress open
     ```
-    Seleccione la carpeta ```**Ghost/Cypress/cypress/integration/**``` y vera que se listan todos los escenarios definidos para las pruebas, seleccione el que desea ejecutar
+    Seleccione la carpeta **```Ghost/Cypress/cypress/integration/```** y vera que se listan todos los escenarios definidos para las pruebas, seleccione el que desea ejecutar
 
 ## Generar reportes VRT usando Resemble JS
 
