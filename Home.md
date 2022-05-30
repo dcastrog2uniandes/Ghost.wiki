@@ -92,7 +92,7 @@ Para poder instalar las dos API's de automatización que se serán empleadas par
 
 ### Instalar Kraken
 Kraken es una herramienta de código abierto para realizar pruebas automáticas del tipo E2E con aplicaciones móviles para Android y aplicaciones WEB
-1. Para instalar la herramienta, abra una terminal, ubíquese en la carpeta **Kraken **e ingrese el siguiente comando:
+1. Para instalar la herramienta, abra una terminal, ubíquese en la carpeta **Kraken** e ingrese el siguiente comando:
 
 ```
 npm install kraken-node
