@@ -137,7 +137,7 @@ Para ejecutar las pruebas exploratorias utilizando pruebas aleatorias automatiza
 ```
  cypress run -C smart-monkey-config.json
 ```
-Una vez finalice la prueba en la carpeta ```Monkeys/monkeys-cypress/results```  quedará el reporte y el video del Monkey
+Una vez finalice la prueba en la carpeta ```Monkeys/monkey-cypress/results```  quedará el reporte y el video del Monkey
 
 
 ## Pruebas de reconocimiento RiPuppet
