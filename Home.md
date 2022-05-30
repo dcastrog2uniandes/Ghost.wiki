@@ -207,9 +207,9 @@ A continuación se muestra una imágen de las generadas que representa el grafo 
 ## Pruebas E2E
 
 ### Kraken
-1. En la raíz de la carpeta Kraken encontrará los directorios grupo_features_1, grupo_features_2, grupo_features_3 y grupo_features_4
+1. En la carpeta _**Kraken **_encontrará los directorios grupo_features_1, grupo_features_2, grupo_features_3 y grupo_features_4
 2. Tomar el directorio grupo_features_1 renombrarlo por features
-3. Ingrese al directorio features y dentro de el encontrará una carpeta llamada ejecutar, en esta están los features con los que se validara las funcionalidades más importantes de Ghost, tomar un archivo a la vez y dejarlo en la raíz del directorio features de Kraken
+3. Ingrese al directorio Kraken/features y dentro de el encontrará una carpeta llamada ejecutar, (en esta están los features con los que se validara las funcionalidades más importantes de Ghost), tomar un archivo a la vez y dejarlo en el directorio Kraken/features
 4. ejecutar el siguiente comando
 ```
 ./node_modules/kraken-node/bin/kraken-node run
