@@ -122,7 +122,7 @@ Para estas pruebas no se requiere la ejecución de algún software, de acuerdo a
 Para ejecutar las pruebas exploratorias utilizando pruebas aleatorias automatizadas con Monkeys-Cypress ejecute los siguientes pasos:
 
 * Descargue el repositorio de esta pagina ( [https://github.com/dcastrog2uniandes/Ghost.git](https://github.com/dcastrog2uniandes/Ghost.git) )
-* Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta ```Monkeys/monkeys-cypress```
+* Desde la consola de comandos ubíquese en la carpeta del repositorio dentro de la carpeta ```Monkeys/monkey-cypress```
 * Ejecutar los siguientes comandos:
 
 ### Instalar dependecias:
