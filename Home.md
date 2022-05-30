@@ -166,7 +166,7 @@ Ahora que cuenta con esta herramienta en su computadora, ejecute el siguiente co
 http-server
 ```
 
-Desde su terminal podrá ver el siguiente resultado:
+Desde su terminal podrá ver un resultado similar al siguiente, donde le muestra las URL donde puede ingresar a ver los resultados :
 ```
 Available on:
   http://172.31.48.1:8080
